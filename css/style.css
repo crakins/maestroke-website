@@ -50,7 +50,6 @@ h1, h2, h3, .wordmark { font-family: var(--serif); font-weight: 600; line-height
 .prose li { margin: 6px 0; }
 .prose li::marker { color: var(--gold); }
 .prose code { font-size: .88em; overflow-wrap: anywhere; }
-.todo { background: var(--gold-pale); color: #2B2620; padding: 1px 6px; border-radius: 4px; }
 
 .footer { border-top: 1px solid var(--gold-dark); color: var(--sage); font-size: 15px; }
 .footer .wrap { display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: space-between; align-items: center; padding-top: 20px; padding-bottom: 20px; }
